@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ijH5Q0HCUzE=",
+  "success": true,
+  "projectFilePath": "/Users/dnkrshvch/Documents/GitHub/Learning/C#/homework_4/Zadacha_27/Zadacha_27.csproj",
+  "expectedPackageFiles": [
+    "/Users/dnkrshvch/.nuget/packages/microsoft.netcore.app.ref/6.0.35/microsoft.netcore.app.ref.6.0.35.nupkg.sha512",
+    "/Users/dnkrshvch/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.35/microsoft.aspnetcore.app.ref.6.0.35.nupkg.sha512",
+    "/Users/dnkrshvch/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.35/microsoft.netcore.app.host.osx-arm64.6.0.35.nupkg.sha512"
+  ],
+  "logs": []
+}
